@@ -22,15 +22,37 @@ void digit_count() {
     (void)digits;
 }
 
+void vector_reverse() {
+    std::vector<int> values;
+    values.push_back(1);
+    values.push_back(2);
+    values.push_back(3);
+    std::vector<int> rev;
+    for (std::size_t i = values.size(); i > 0; --i) rev.push_back(values[i - 1]);
+    (void)rev;
+}
+
+void cube_value() {
+    int x = 7;
+    int cube = x * x * x;
+    (void)cube;
+}
+
 extern "C" int placid_maple();
-extern "C" void vivid_crescent();
-extern "C" void vivid_kite();
+extern "C" void still_compass();
+extern "C" void swift_compass();
+extern "C" void subtle_delta();
+extern "C" void noble_willow();
 
 int main() {
     count_multiples();
     max_of_two();
     digit_count();
-    vivid_crescent();
-    vivid_kite();
+    vector_reverse();
+    cube_value();
+    still_compass();
+    swift_compass();
+    subtle_delta();
+    noble_willow();
     return placid_maple();
 }
